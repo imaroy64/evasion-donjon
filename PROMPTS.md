@@ -24,10 +24,10 @@ Outil(s) d'IA utilisé(s) : (ex. Copilot, Claude, ChatGPT... dans VS Code ou dan
 
 ---
 
-## Entrée 2 - AAAA-MM-JJ - Codé sans IA : ...
+## Entrée 2 - 2026-12-11 - Codé sans IA : ROYO Imanol
 
-- **Ce que j'ai codé moi-même** :
-- **Difficulté rencontrée et comment je l'ai résolue** :
+- **Ce que j'ai codé moi-même** : J'ai pu reprendre le projet de codage d'un jeu lors d'une semestre 3 a L'EIGSI ou les classes étaient relativement les mêmes.
+- **Difficulté rencontrée et comment je l'ai résolue** : Lorsque je testais le magicien, il affichait un KO, j'ai alors remplacé les KO par KO1, KO2, KO3 pour identifier la source du prpoblème. Il venait du code test lui même car le mana perd 5 lors d'une attaque et on cherchait à ne plus avoir assez de mana lors de ce test là. Donc nous avons fais attaquer le magicien pour le rendre à court de mana avant le test. 
 
 ---
 
