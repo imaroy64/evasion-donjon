@@ -22,14 +22,23 @@ Outil(s) d'IA utilisé(s) : (ex. Copilot, Claude, ChatGPT... dans VS Code ou dan
 -
 - **Appris** : J'ai compris le cheminement à effectuer pour compléter le code de ma classe .
 
----
+## Entrée 1 - 2026-12-11 - Aide pour les tests de la  classe archer et monstre (auteur : Thomas )
+**Objectif** : Savoir si on peut utiliser la meme logique que les tests fournis pour créer les tests pour archer et monstre.
+**Prompt** (copier le prompt exact) :
+je suis à la partie sur les tests on doit crée un test pour monstre et archer .Je peux refaire le meme raisonnement que les test deja fourni ?
+**Résultat** : L'IA valide notre hypothèse comme quoi nous pouvons réutiliser la meme logique pour nos tests mais que nous devons faire attention car archer et monstre attaquent avec une partie d'aléatoire (random).
+**Gardé / rejeté** :Nous avons donc gardé la meme logique pour creer nos 2 tests et pour la partie aléatoire on s'est servi de plusieurs valeurs (12 et 2).
+**Appris** L'ia a confirmé ce que l'on penser faire pour les tests 
+
+
+
+
 
 ## Entrée 2 - 2026-12-11 - Codé sans IA : ROYO Imanol
 
 - **Ce que j'ai codé moi-même** : J'ai pu reprendre le projet de codage d'un jeu lors d'une semestre 3 a L'EIGSI ou les classes étaient relativement les mêmes.
 - **Difficulté rencontrée et comment je l'ai résolue** : Pour vérifier que nos classes fonctionnent bien, on a regroupé plusieurs tests dans le fichier `tests.py`. Pour chaque classe (`Guerrier`, `Magicien`, `Archer` et `Monstre`), on crée un personnage, on appelle ses différentes méthodes (`attaquer`, `subir_degats`, `boire_potion`, etc.) et on vérifie avec des `if` que le résultat est bien celui attendu. S'il y a un souci, le programme affiche « KO » dans la console. On a fait attention à tester les cas un peu particuliers, comme les PV qui ne doivent pas passer en négatif, l'archer à court de flèches, les dégâts aléatoires des monstres ou le magicien sans mana.
 D'ailleurs, en testant le magicien, on a eu un « KO » au début. On les a donc renommés en `KO1`, `KO2` et `KO3` pour repérer précisément d'où venait l'erreur. On s'est finalement rendu compte que le problème venait du test lui-même : comme Merlin commençait avec 12 de mana et qu'une attaque n'en coûte que 5, il lui en restait encore assez pour une deuxième boule de feu au moment où on voulait tester son coup de bâton. On a donc rajouté une attaque juste avant pour le vider de son mana, et le test est passé. Tant qu'aucun « KO » ne s'affiche à l'exécution, on sait que nos classes tiennent la route et qu'on peut passer à la suite.
-Si on essaie de créer un objet directement avec `Personnage("Bob", 10)`, Python nous renvoie une erreur (`TypeError`). C'est tout simplement parce que `Personnage` est une classe abstraite : elle sert juste de modèle de base et contient la méthode `attaquer()` qui n'est pas encore codée dedans, donc on ne peut pas l'instancier directement — il faut forcément passer par une classe fille comme `Guerrier` ou `Magicien`. Pour réutiliser au maximum le code de cette classe parent, on profite d'abord de l'héritage pour ne pas avoir à recopier les méthodes communes comme `soigner()` ou les getters. Et quand une classe fille doit adapter un comportement, on utilise `super()` pour appeler la méthode du parent (par exemple dans `__init__`, `__str__`, `subir_degats()` ou `boire_potion()`) et on se contente d'y ajouter uniquement ce qui est spécifique au personnage.
 
 ---
 
