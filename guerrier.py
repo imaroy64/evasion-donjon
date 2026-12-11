@@ -19,3 +19,4 @@ class Guerrier(Personnage):
     def subir_degats(self, degats: int) -> None:
         degats_reduits = max(0, degats - self._armure)
         super().subir_degats(degats_reduits)
+
