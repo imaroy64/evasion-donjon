@@ -10,17 +10,17 @@ Outil(s) d'IA utilisé(s) : (ex. Copilot, Claude, ChatGPT... dans VS Code ou dan
 
 ---
 
-## Entrée 1 - AAAA-MM-JJ - Titre court (auteur : A ou B)
+## Entrée 1 - 2026-12-11 - Aide pour la classe archer (auteur : Thomas )
 
-- **Objectif** : ce que je voulais obtenir
+- **Objectif** : Savoir par où commencer pour coder 
 - **Prompt** (copier le prompt exact) :
-  ```
+  ``je suis en POO et je dois complter une classe dite archer à partir d'une classe mère Personnage peux tu me guider par ou commencer`
   ...
   ```
-- **Résultat** : ce que l'IA a produit (résumé, fichiers modifiés)
-- **Gardé / rejeté** : ce que j'ai accepté, ce que j'ai refusé, et pourquoi
-- **Vérifié** : comment j'ai vérifié (assert, partie jouée, débogueur...)
-- **Appris** : ce que j'ai compris grâce à cet échange
+- **Résultat** : Il m'a dit de regarder la classe guerrier pour faire pareil concernant la struture car mon camarade avait déjà fait archer . Il m'a dit de commencer par init 
+- **Gardé / rejeté** :j'ai gardé le fait de commencer par init car il faut le faire , j'ai également gardé le fait qu'il fallait ecrire ses attributs et méthodes .
+-
+- **Appris** : J'ai compris le cheminement à effectuer pour compléter le code de ma classe .
 
 ---
 
