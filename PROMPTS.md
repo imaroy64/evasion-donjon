@@ -2,8 +2,7 @@
 
 Binôme : Imanol ROYO (A) - Thomas GADEAUD (B)
 Outil(s) d'IA utilisé(s) : (ex. Copilot, Claude, ChatGPT... dans VS Code ou dans le navigateur)
-**AGENTS.md donné à l'IA (OBLIGATOIRE)** : comment ? (ex. lu automatiquement par Copilot / copié en CLAUDE.md /
-collé au début de chaque conversation ChatGPT)
+**AGENTS.md donné à l'IA (OBLIGATOIRE)** : comment ? J'ai Gemini directement dans VS Code je lui ai envoyé le texte présent dans README.md pour pas qu'il fasse le travail à notre place et juste qu'il nous aide . Je reproduis cette action à chaque conversation .
 
 > Une entrée par échange **significatif** avec l'IA, écrite **au fil de l'eau** et committée avec le code
 > concerné. Le plus important : ce que vous avez **gardé**, **rejeté**, **vérifié** et **appris**.
