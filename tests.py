@@ -1,6 +1,8 @@
 """Tests : lancer « python tests.py ». À compléter avec VOS propres tests (au moins un par classe)."""
 from guerrier import Guerrier
 from magicien import Magicien
+from archer import Archer
+from monstre import Monstre, creer_monstre
 
 print("avec Conan")
 conan = Guerrier("Conan", 40, 6)
@@ -28,7 +30,27 @@ if merlin.get_mana() != 12:
     print("KO3")
 
 # À COMPLÉTER : des tests pour Archer, Monstre, Labyrinthe...
-# ...
+print("avec Robin (Archer)")
+robin = Archer("Robin", 40, 1.0, 1)  # dextérité à 1.0 pour être sûr de toucher
+if robin.attaquer() != 10:           # tir réussi
+    print("KO1")
+if robin.get_fleches() != 0:         # la flèche a bien été consommée
+    print("KO2")
+if robin.attaquer() != 2:            # plus de flèches : coup de dague
+    print("KO3")
+if "[0 flèches]" not in str(robin):  # vérification de l'affichage
+    print("KO4")
+
+print("avec le Gobelin (Monstre)")
+gobelin = creer_monstre("G")         # Gobelin : 10 PV, 1 à 4 dégâts
+if gobelin.get_pv() != 10 or gobelin.get_degats_max() != 4:
+    print("KO1")
+degats = gobelin.attaquer()
+if not (1 <= degats <= 4):           # dégâts bien dans l'intervalle [1, 4]
+    print("KO2")
+gobelin.subir_degats(20)
+if gobelin.get_pv() != 0:            # pas de PV négatifs
+    print("KO3")
 
 
 # Jalon 2 : enlever les # devant les lignes suivantes
