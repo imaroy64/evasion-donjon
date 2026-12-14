@@ -31,7 +31,10 @@ je suis à la partie sur les tests on doit crée un test pour monstre et archer 
 **Appris** L'ia a confirmé ce que l'on penser faire pour les tests 
 
 
-
+Entrée 3 - 2026-12-14 - Explication du jalon 1 de Labyrinthe (auteur : A ou B)
+Objectif : Comprendre le code déjà présent dans labyrinthe.py pour le jalon 1.
+Prompt : explique ce qui a ete complete dans le jalon 1 de labyrinthe
+Résultat : L'IA a expliqué le rôle des constantes, du chargement de la grille dans __init__, de la gestion des bords dans get_case, et de l'affichage dans decrire et afficher.
 
 
 ## Entrée 2 - 2026-12-11 - Codé sans IA : ROYO Imanol
