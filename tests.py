@@ -3,6 +3,7 @@ from guerrier import Guerrier
 from magicien import Magicien
 from archer import Archer
 from monstre import Monstre, creer_monstre
+from labyrinthe import Labyrinthe, MUR, VIDE
 
 print("avec Conan")
 conan = Guerrier("Conan", 40, 6)
@@ -51,6 +52,18 @@ if not (1 <= degats <= 4):           # dégâts bien dans l'intervalle [1, 4]
 gobelin.subir_degats(20)
 if gobelin.get_pv() != 0:            # pas de PV négatifs
     print("KO3")
+
+print("avec Labyrinthe (niveau1)")
+lab = Labyrinthe("niveaux/niveau1.txt")
+depart = lab.get_depart()
+
+if lab.get_case(depart[0], depart[1]) != VIDE:   # "H" doit avoir été remplacé par "."
+    print("KO1")
+if lab.get_case(-1, 0) != MUR or lab.get_case(999, 999) != MUR:   # hors grille = mur
+    print("KO2")
+
+lab.decrire(depart)    # doit afficher les directions libres autour du départ
+lab.afficher(depart)   # doit afficher toute la carte en couleur avec @ en vert
 
 
 # Jalon 2 : enlever les # devant les lignes suivantes

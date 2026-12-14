@@ -33,34 +33,56 @@ class Labyrinthe:
                 if ligne.strip() != "":                          # on ignore les lignes vides
                     self._grille.append(list(ligne.rstrip("\n")))  # une ligne = une liste de caractères
         self._depart: tuple[int, int] = (0, 0)
-        # À COMPLÉTER : chercher la case DEPART ("H") dans la grille, mémoriser sa position
-        # dans self._depart, et la remplacer par un couloir (VIDE)
+        for l in range(len(self._grille)):
+            for c in range(len(self._grille[l])):
+                if self._grille[l][c] == DEPART:
+                    self._depart = (l, c)
+                    self._grille[l][c] = VIDE
 
     def get_depart(self) -> tuple[int, int]:
         return self._depart
 
     def get_case(self, l: int, c: int) -> str:
         """Le contenu de la case (l, c). En dehors de la grille : on fait comme si c'était un mur."""
-        # À COMPLÉTER
-        pass
+        if 0 <= l < len(self._grille) and 0 <= c < len(self._grille[l]):
+            return self._grille[l][c]
+        return MUR
 
     def vider_case(self, l: int, c: int) -> None:
         """La case devient un couloir (monstre vaincu, potion bue)."""
-        # À COMPLÉTER
-        pass
+        if 0 <= l < len(self._grille) and 0 <= c < len(self._grille[l]):
+            self._grille[l][c] = VIDE
 
     def decrire(self, position: tuple[int, int]) -> None:
         """Vue du héros, qui ne voit que immédiatement autour de sa case. Exemple d'affichage :
         Les passages possibles sont : nord, sud."""
-        # À COMPLÉTER : pour chaque touche de DIRECTIONS, regarder si la case voisine est un mur
-        pass
+        l, c = position
+        passages: list[str] = []
+        for nom, dl, dc in DIRECTIONS.values():
+            if self.get_case(l + dl, c + dc) != MUR:
+                passages.append(nom)
+        print("Les passages possibles sont : " + ", ".join(passages))
 
     def afficher(self, position_heros: tuple[int, int]) -> None:
         """Vue du héros, en mode lumière : affichage de toute la carte, en couleur (héros @ en vert, monstres en rouge...)."""
-        # À COMPLÉTER. Exemple d'utilisation de colorama :
-        #     print(Fore.RED + "G" + Style.RESET_ALL)       # G en rouge, puis retour à la normale
-        # Astuce : construire chaque ligne dans une chaîne de caractères (str), puis l'afficher avec print.
-        pass
+        for l in range(len(self._grille)):
+            ligne_affichee = ""
+            for c in range(len(self._grille[l])):
+                if (l, c) == position_heros:
+                    ligne_affichee += Fore.GREEN + "@" + Style.RESET_ALL
+                else:
+                    case = self._grille[l][c]
+                    if case in ("G", "K", "D"):
+                        ligne_affichee += Fore.RED + case + Style.RESET_ALL
+                    elif case == POTION:
+                        ligne_affichee += Fore.MAGENTA + case + Style.RESET_ALL
+                    elif case == SORTIE:
+                        ligne_affichee += Fore.YELLOW + case + Style.RESET_ALL
+                    elif case == MUR:
+                        ligne_affichee += Style.DIM + case + Style.RESET_ALL
+                    else:
+                        ligne_affichee += case
+            print(ligne_affichee)
 
     # ---------------- Jalon 2 ----------------
 
