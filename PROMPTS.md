@@ -40,7 +40,8 @@ Entrée 4 - 2026-12-16 - Présentation du jeu pour le README (auteur :  ou B)
 Objectif : Rédiger 2 ou 3 phrases de présentation du jeu pour la section ## Le jeu de README.md.
 Prompt : en prenant en compte les elements du jeu le but les heros les monstres l'agent fais moi 2 ou 3 phrases de presentation
 Résultat : L'IA a proposé un texte de 3 phrases résumant le but du jeu, les trois classes de héros, les monstres du bestiaire et le rôle de l'agent autonome.
-Gardé / rejeté : la premiere phrase de presentation car c'etait un bon resumé et la suite j'ai ecris seul en m'inspirant 
+Gardé / rejeté : la premiere phrase de presentation car c'etait un bon resumé et la suite j'ai ecris seul en m'inspirant
+appris: rien seulement une confirmation  
 
 Entrée 5 - 2026-12-16 - Explication de jeu.py (auteur : A ou B)
 Objectif : Comprendre le code déjà présent dans jeu.py et voir ce qu'il reste à faire.
@@ -59,8 +60,16 @@ Objectif : Commencer à compléter la classe Agent dans agent.py.
 Prompt : pour la classe agent tu peux m'aider
 Résultat : L'IA a fait le point sur les méthodes déjà faites (construire_arbre, chercher_sortie) et donné les étapes et une piste pour écrire plus_court_chemin.
 gardé: nous avons gardé tout ce qu'elle a dit et on s'est aidé d'une autre ia pour nous aider car cela commence à se complexifier 
+Appris: Nous avons appris à codé avec des tuples et à coder cette classe en nous servant de la structure 
 
 
+Entrée 8 - 2026-12-16 - Piste pour suivre dans Agent (auteur : A ou B)
+Objectif : Compléter la méthode suivre dans agent.py après avoir fini plus_court_chemin.
+Prompt : Nous avons reussi à coder plus court chemin et chercher sortie peux tu nous aider pour la suite toujours dans la classe agent
+Résultat : L'IA a validé plus_court_chemin et proposé les étapes pour écrire suivre (cas du chemin vide, entrer_case, test est_vivant(), afficher, time.sleep, arrêt sur SORTIE).
+Gardé / rejeté : Nous avons gardé les etapes proposées par l'ia pour coder suivre 
+Vérifié : elle a validé notre fonction chercher et plus court chemin
+Appris : j'ai compris le bon cheminement à avoir 
 
 
 
