@@ -47,6 +47,18 @@ Objectif : Comprendre le code déjà présent dans jeu.py et voir ce qu'il reste
 Prompt : dans le fichier jeu.py il y a les regles du jeu peux tu m'expliquer le code deja en place puis m'aider pour commencer à le completer
 Résultat : L'IA a expliqué combat et entrer_case, signalé que il fallait commencer par expliqué le cheminement d'un combat et m'a donné un debut de code  , et proposé de continuer avec choisir_heros dans main.py.
 Gardé / rejeté : j'ai gardé sa proposition de debut de code et nous l'avons codé avec ca .
+Entrée 6 - 2026-12-16 - Vérification de voisins dans Labyrinthe (auteur : A ou B)
+Objectif : Commencer le jalon 2 avec la méthode voisins de labyrinthe.py.
+Prompt : je suis au jalon 2 il faut commencer à completer voisin dans la classe labyrinthe peux tu m'aider
+Résultat : L'IA a constaté que voisins était déjà  pré-complétée dans labyrinthe.py, en a expliqué le fonctionnement ligne par ligne, a proposé un chemin pour commencer à le coder 
+
+Appris : j'ai appris à me servir des tuples car je ne les maitrise pas vraiment bien 
+
+
+
+
+
+
 
 ## Entrée 2 - 2026-12-11 - Codé sans IA : ROYO Imanol
 
