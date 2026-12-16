@@ -21,15 +21,29 @@ class Agent:
         racine = Noeud(self._labyrinthe.get_depart())
         deja_dans_arbre: list[tuple[int, int]] = [racine.get_position()]
         file: list[Noeud] = [racine]          # la file du TD9-10 : enfiler = append, défiler = pop(0)
-        # À COMPLÉTER
+        while len(file) > 0:
+            noeud = file.pop(0)
+            for voisin in self._labyrinthe.voisins(noeud.get_position()):
+                if voisin not in deja_dans_arbre:
+                    enfant = Noeud(voisin, parent=noeud)
+                    noeud.ajouter_enfant(enfant)
+                    deja_dans_arbre.append(voisin)
+                    file.append(enfant)
         return racine
 
     def chercher_sortie(self, racine: Noeud) -> Noeud | None:
         """Parcours en largeur de l'arbre, comme affichage_largeur() au TD9-10, mais au lieu d'afficher
         chaque nœud, on s'arrête au premier nœud qui est sur la SORTIE et on le retourne.
         None si la sortie n'est pas dans l'arbre."""
-        # À COMPLÉTER
-        pass
+        file: list[Noeud] = [racine]
+        while len(file) > 0:
+            noeud = file.pop(0)
+            l, c = noeud.get_position()
+            if self._labyrinthe.get_case(l, c) == SORTIE:
+                return noeud
+            for enfant in noeud.get_enfants():
+                file.append(enfant)
+        return None
 
     def plus_court_chemin(self) -> list[tuple[int, int]]:
         """Construit l'arbre, cherche le nœud de la sortie, puis remonte de parent en parent
