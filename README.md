@@ -23,3 +23,6 @@ z (nord), q (ouest), s (sud), d (est), x (quitter)
 ## Organisation du code
 
 (À COMPLÉTER : une ligne par fichier, à quoi il sert)
+
+## Reponse question 5.6
+L'agent meurt à chaque fois dans le niveau 2 car il prend en compte seulement le plus court sans prendre en compte les monstres et les degats qu'ils infligent sur son passage
