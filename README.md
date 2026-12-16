@@ -4,8 +4,8 @@ Projet de Imanol ROYO (A) et Thomas GADEAUD (B) - TD13-16 Structures de données
 
 ## Le jeu
 
-(À COMPLÉTER : 2 ou 3 phrases sur le but du jeu, les héros, les monstres, l'agent)
 
+L'Évasion du Donjon est un jeu en console dont le but est de guider un héros à travers un labyrinthe jusqu'à la sortie, tout en utilisant des potions et en survivant aux combats. Le joueur peut incarner un Guerrier, un Archer ou un Magicien pour affronter les monstres du donjon : Gobelins, Squelettes et Dragons. Le projet inclut également un agent autonome (un Guerrier) capable d'analyser la carte pour trouver tout seul le plus court chemin — ou un chemin sûr — jusqu'à la sortie.
 ## Installation
 
     python -m venv .venv

@@ -36,7 +36,11 @@ Objectif : Comprendre le code déjà présent dans labyrinthe.py pour le jalon 1
 Prompt : explique ce qui a ete complete dans le jalon 1 de labyrinthe
 Résultat : L'IA a expliqué le rôle des constantes, du chargement de la grille dans __init__, de la gestion des bords dans get_case, et de l'affichage dans decrire et afficher.
 
-
+Entrée 4 - 2026-12-16 - Présentation du jeu pour le README (auteur :  ou B)
+Objectif : Rédiger 2 ou 3 phrases de présentation du jeu pour la section ## Le jeu de README.md.
+Prompt : en prenant en compte les elements du jeu le but les heros les monstres l'agent fais moi 2 ou 3 phrases de presentation
+Résultat : L'IA a proposé un texte de 3 phrases résumant le but du jeu, les trois classes de héros, les monstres du bestiaire et le rôle de l'agent autonome.
+Gardé / rejeté : la premiere phrase de presentation car c'etait un bon resumé et la suite j'ai ecris seul en m'inspirant 
 ## Entrée 2 - 2026-12-11 - Codé sans IA : ROYO Imanol
 
 - **Ce que j'ai codé moi-même** : J'ai pu reprendre le projet de codage d'un jeu lors d'une semestre 3 a L'EIGSI ou les classes étaient relativement les mêmes.
