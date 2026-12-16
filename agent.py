@@ -66,8 +66,23 @@ class Agent:
         """Joue le chemin pour de vrai, case par case, avec entrer_case() (les mêmes règles que le joueur),
         en affichant toute la carte à chaque pas (time.sleep(pause) pour avoir le temps de voir).
         S'arrête si le héros meurt ou atteint la sortie."""
-        # À COMPLÉTER
-        pass
+        if not chemin:
+            print("Aucun chemin trouvé !")
+            return
+
+        for position in chemin:
+            if not entrer_case(self._heros, self._labyrinthe, position):
+                print("GAME OVER... L'agent est mort.")
+                return
+
+            self._labyrinthe.afficher(position)
+            print(self._heros)
+
+            if self._labyrinthe.get_case(position[0], position[1]) == SORTIE:
+                print("VICTOIRE ! L'agent s'est échappé du donjon !")
+                return
+
+            time.sleep(pause)
 
     # ---------------- Étape 6 : le chemin sûr ----------------
 

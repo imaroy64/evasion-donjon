@@ -5,7 +5,7 @@ from archer import Archer
 from magicien import Magicien
 from labyrinthe import Labyrinthe, DIRECTIONS, SORTIE
 from jeu import entrer_case
-# from agent import Agent          # jalon 2 : enlever le # au début de cette ligne
+from agent import Agent          # jalon 2 : enlever le # au début de cette ligne
 
 
 def choisir(question: str, reponses: list[str]) -> str:
@@ -64,15 +64,19 @@ def jouer(heros: Personnage, labyrinthe: Labyrinthe, lumiere: bool) -> None:
 
 def main() -> None:
     print("=== L'Évasion du Donjon ===")
-    mode = choisir("1. Jouer   2. Jouer (mode lumiere)\n> ", ["1", "2"])
-    # Jalon 2 : ajouter au menu  3. Agent : plus court chemin   4. Agent : chemin sûr
+    mode = choisir("1. Jouer   2. Jouer (mode lumiere)   3. Agent : plus court chemin\n> ", ["1", "2", "3"])
+    # Jalon 2 (étape 6) : on ajoutera ensuite  4. Agent : chemin sûr
     niveau = choisir("Niveau 1 ou 2 ? ", ["1", "2"])
     if niveau == "1":
         labyrinthe = Labyrinthe("niveaux/niveau1.txt")
     else:
         labyrinthe = Labyrinthe("niveaux/niveau2.txt")
+
     if mode in ("1", "2"):
         jouer(choisir_heros(), labyrinthe, lumiere=(mode == "2"))
+    elif mode == "3":
+        agent = Agent(Guerrier("Agent", 40, 6), labyrinthe)
+        agent.suivre(agent.plus_court_chemin())
 
 
 if __name__ == "__main__":
