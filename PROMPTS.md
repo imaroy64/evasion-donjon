@@ -60,7 +60,10 @@ Pour le labyrinthe, on a complété la classe `Labyrinthe` dans `labyrinthe.py` 
 ## Bilan du jalon 1 (fin du TD13-14)
 
 - Ce que l'IA nous a fait gagner :
+elle nous a permis de gagner énormément de temps par exemple pour démarrer la classe Archer pour debugger certains code issus de nos travaux de l'année précédentes . Elle nous a aussi permis de comprendre le code deja présent dans les fichiers labyrinthe et jeu et elle nous a aidé à commencer à les compléter .
+
 - Ce qu'elle a mal fait / ce qu'on a dû corriger :
+nous avons du corriger nous meme une erreur sur le mana dans le test du Magicien , nous avons du adapter ses reponses aux exigences du projet et du code .
 
 ## Bilan du jalon 2 (fin du TD15-16)
 
