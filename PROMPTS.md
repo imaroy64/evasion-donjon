@@ -99,4 +99,7 @@ nous avons du corriger nous meme une erreur sur le mana dans le test du Magicien
 ## Bilan du jalon 2 (fin du TD15-16)
 
 - Ce que l'IA nous a fait gagner :
+Dans le jalon 2 nous nous sommes davantage servi de l'ia car la partie nous semblait plus difficile au vu de nos compétences. Elle nous a aidé à savoir par quoi commencer pour compléter les codes à chaque fois et elle nous disait apres coup si ce que l'on avait codé était juste. c'etait un moyen de faire une autoévaluation. Dans la classe agent elle nous a aidé à chaque fonction pour nous aiguiller car nous étions un peu perdu . En bilan elle nous a pas mal aidé et nous a fait gagner beaucoup de temsp et nous a appris pas mal de choses . 
+Aores coup on lui a demandé de nous expliquer plein de choses sur les codes deja fournis pour une comprehension optimale .
 - Ce qu'elle a mal fait / ce qu'on a dû corriger :
+Nous avons fais quelques modification sur les codes fournis dans les test mais globalement elle a plutot bien répondu à nos attentes sans faire le projet c'etait plutot un support .
