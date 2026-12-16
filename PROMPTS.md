@@ -71,7 +71,13 @@ Gardé / rejeté : Nous avons gardé les etapes proposées par l'ia pour coder s
 Vérifié : elle a validé notre fonction chercher et plus court chemin
 Appris : j'ai compris le bon cheminement à avoir 
 
-
+Entrée 9 - 2026-12-16 - Calcul des pertes de PV au pire dans Agent (auteur : A ou B)
+Objectif : Comprendre et vérifier les méthodes de calcul de risques de l'étape 6 (pertes_au_pire et pv_au_pire) dans agent.py afin de préparer l'évaluation du chemin sûr.
+Prompt : tu peux m'aider pour la partie perte pv de l'agent et fais un bilan plus long pour cette entrée a la fin
+Résultat : L'IA a constaté que pertes_au_pire et pv_au_pire étaient déjà implémentées dans agent.py et a détaillé leur fonctionnement. Pour pertes_au_pire, elle a expliqué le calcul du nombre de coups avec math.ceil(pv_monstre / force), le fait que le monstre ne riposte que (tours - 1) fois puisque le guerrier attaque en premier, la réduction par l'armure bornée à 0 avec max(0, degats_max - armure), ainsi que l'exemple chiffré contre le Dragon (35 PV perdus). Pour pv_au_pire, elle a montré comment la fonction simule le parcours sans modifier le héros ni la grille : soustraction des pertes contre chaque monstre avec arrêt anticipé à 0 si pv <= 0, et gain de 15 PV borné à pv_max sur les potions via min(pv + 15, pv_max). Enfin, elle a indiqué le test correspondant à décommenter dans tests.py.
+Gardé / rejeté : j'ai gardé ses explications pour compléter le code sans rien enlevé
+Vérifié :
+Appris :J'ai appris à coder un agent "intelligent" qui prend en compte les risques 
 
 ## Entrée 2 - 2026-12-11 - Codé sans IA : ROYO Imanol
 
