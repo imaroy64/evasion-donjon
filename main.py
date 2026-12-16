@@ -64,8 +64,10 @@ def jouer(heros: Personnage, labyrinthe: Labyrinthe, lumiere: bool) -> None:
 
 def main() -> None:
     print("=== L'Évasion du Donjon ===")
-    mode = choisir("1. Jouer   2. Jouer (mode lumiere)   3. Agent : plus court chemin\n> ", ["1", "2", "3"])
-    # Jalon 2 (étape 6) : on ajoutera ensuite  4. Agent : chemin sûr
+    mode = choisir(
+        "1. Jouer   2. Jouer (mode lumiere)   3. Agent : plus court chemin   4. Agent : chemin sûr\n> ",
+        ["1", "2", "3", "4"],
+    )
     niveau = choisir("Niveau 1 ou 2 ? ", ["1", "2"])
     if niveau == "1":
         labyrinthe = Labyrinthe("niveaux/niveau1.txt")
@@ -77,6 +79,19 @@ def main() -> None:
     elif mode == "3":
         agent = Agent(Guerrier("Agent", 40, 6), labyrinthe)
         agent.suivre(agent.plus_court_chemin())
+    elif mode == "4":
+        agent = Agent(Guerrier("Agent", 40, 6), labyrinthe)
+        a_eviter: list[tuple[int, int]] = []
+        while True:
+            chemin = agent.plus_court_chemin(a_eviter)
+            if not chemin:
+                print("Aucun chemin sûr trouvé ! L'agent reste à l'abri.")
+                break
+            if agent.pv_au_pire(chemin) > 0:
+                agent.suivre(chemin)
+                break
+            print(f"Trop dangereux ! {chemin}")
+            a_eviter.extend(chemin[1:-1])
 
 
 if __name__ == "__main__":
