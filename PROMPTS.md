@@ -54,7 +54,11 @@ Résultat : L'IA a constaté que voisins était déjà  pré-complétée dans la
 
 Appris : j'ai appris à me servir des tuples car je ne les maitrise pas vraiment bien 
 
-
+Entrée 7 - 2026-12-16 - Démarrage de Agent avec plus_court_chemin (auteur : A ou B)
+Objectif : Commencer à compléter la classe Agent dans agent.py.
+Prompt : pour la classe agent tu peux m'aider
+Résultat : L'IA a fait le point sur les méthodes déjà faites (construire_arbre, chercher_sortie) et donné les étapes et une piste pour écrire plus_court_chemin.
+gardé: nous avons gardé tout ce qu'elle a dit et on s'est aidé d'une autre ia pour nous aider car cela commence à se complexifier 
 
 
 
