@@ -41,6 +41,13 @@ Objectif : Rédiger 2 ou 3 phrases de présentation du jeu pour la section ## Le
 Prompt : en prenant en compte les elements du jeu le but les heros les monstres l'agent fais moi 2 ou 3 phrases de presentation
 Résultat : L'IA a proposé un texte de 3 phrases résumant le but du jeu, les trois classes de héros, les monstres du bestiaire et le rôle de l'agent autonome.
 Gardé / rejeté : la premiere phrase de presentation car c'etait un bon resumé et la suite j'ai ecris seul en m'inspirant 
+
+Entrée 5 - 2026-12-16 - Explication de jeu.py (auteur : A ou B)
+Objectif : Comprendre le code déjà présent dans jeu.py et voir ce qu'il reste à faire.
+Prompt : dans le fichier jeu.py il y a les regles du jeu peux tu m'expliquer le code deja en place puis m'aider pour commencer à le completer
+Résultat : L'IA a expliqué combat et entrer_case, signalé que il fallait commencer par expliqué le cheminement d'un combat et m'a donné un debut de code  , et proposé de continuer avec choisir_heros dans main.py.
+Gardé / rejeté : j'ai gardé sa proposition de debut de code et nous l'avons codé avec ca .
+
 ## Entrée 2 - 2026-12-11 - Codé sans IA : ROYO Imanol
 
 - **Ce que j'ai codé moi-même** : J'ai pu reprendre le projet de codage d'un jeu lors d'une semestre 3 a L'EIGSI ou les classes étaient relativement les mêmes.
