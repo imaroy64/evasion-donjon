@@ -39,7 +39,7 @@ if robin.attaquer() != 10:           # tir réussi
     print("KO1")
 if robin.get_fleches() != 0:         # la flèche a bien été consommée
     print("KO2")
-if robin.attaquer() != 2:            # plus de flèches : coup de dague
+if robin.attaquer() != 2:            # plus de flèches 
     print("KO3")
 if "[0 flèches]" not in str(robin):  # vérification de l'affichage
     print("KO4")
@@ -59,7 +59,7 @@ print("avec Labyrinthe (niveau1)")
 lab = Labyrinthe("niveaux/niveau1.txt")
 depart = lab.get_depart()
 
-if lab.get_case(depart[0], depart[1]) != VIDE:   # "H" doit avoir été remplacé par "."
+if lab.get_case(depart[0], depart[1]) != VIDE:   #
     print("KO1")
 if lab.get_case(-1, 0) != MUR or lab.get_case(999, 999) != MUR:   # hors grille = mur
     print("KO2")
