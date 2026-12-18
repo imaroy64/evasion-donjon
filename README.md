@@ -1,7 +1,7 @@
 # L'Évasion du Donjon
 
 Projet de Imanol ROYO (A) et Thomas GADEAUD (B) - TD13-16 Structures de données & Algorithmique, EIGSI
-
+implication  Gadeaud Thomas 50% Royo Imanol 50%
 ## Le jeu
 
 
@@ -26,3 +26,4 @@ z (nord), q (ouest), s (sud), d (est), x (quitter)
 
 ## Reponse question 5.6
 L'agent meurt à chaque fois dans le niveau 2 car il prend en compte seulement le plus court sans prendre en compte les monstres et les degats qu'ils infligent sur son passage
+
